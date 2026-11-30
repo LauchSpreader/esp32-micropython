@@ -31,6 +31,7 @@ class GFX:
             self.pixel(x0 + y, y0 - x, color)
             self.pixel(x0 - y, y0 - x, color)
 
+    
     def fill_circle(self, x0, y0, r, color):
         for y in range(-r, r + 1):
             for x in range(-r, r + 1):
