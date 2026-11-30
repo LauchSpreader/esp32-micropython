@@ -13,3 +13,5 @@ for i in range(30):
     oled.invert(1)
 
 oled.show()
+
+#drawing a simple triangle. 
